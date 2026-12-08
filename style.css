@@ -26,7 +26,6 @@ a {
     flex-wrap: wrap;
     gap: 20px;
     padding: 18px 5%;
-    background: #f3d9c5;
 }
 
 .header h1 {
@@ -36,7 +35,6 @@ a {
 
 .header nav {
     display: flex;
-    flex-wrap: wrap;
     gap: 20px;
 }
 
@@ -78,9 +76,6 @@ a {
     cursor: pointer;
 }
 
-.btn:hover {
-    background: #633c24;
-}
 
 .products, .page-section {
     padding: 50px 5%;
@@ -146,7 +141,7 @@ a {
 .footer {
     background: #4b3022;
     color: white;
-    padding: 32px 5%;
+    padding: 32px ;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
